@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "run_scope": "Full planned comparison",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 4650,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "labels": [
+    "kept",
+    "changed",
+    "dropped"
+  ],
+  "training_duplicate_policy": "Inverse training-fold duplicate multiplicity",
+  "evaluation_unit": "Source/prompt pair; originals grouped across all folds",
+  "selection": "Within each outer fold choose model family and parameters using inner macro-F1 only",
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "sentence-transformers": "5.7.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.0"
+  },
+  "final_model": "semantic_condition_lr"
+}
