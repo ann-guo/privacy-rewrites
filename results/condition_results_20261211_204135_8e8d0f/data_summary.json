@@ -1,0 +1,18 @@
+{
+  "raw_pairs": 500,
+  "retained_pairs": 490,
+  "retained_originals": 98,
+  "label_counts": {
+    "kept": 377,
+    "changed": 78,
+    "dropped": 35
+  },
+  "distinct_training_pairs": 488,
+  "excluded_pairs": 10,
+  "input_sha256": {
+    "NLP project - data - human.csv": "a4958d4e321a52ba75966043646b762c714f21132c177cc247af566361cf65d3",
+    "NLP project - data - ChatGPT.csv": "80d1d0cbb3072b18e50ffac266f72fa720e7592034258a9fc91c2a19aac25f10",
+    "NLP project - data - Llama 3 8B.csv": "331fe7c790b7f8b2c3330db35720512afd0ebb4b563ebab9dc4a2bee136f7900"
+  },
+  "annotation_note": "Existing labels retained except explicit override records. Mixed partial-drop/partial-change cases require a team annotation rule; this program does not assume the existing labels are an adjudicated gold standard."
+}

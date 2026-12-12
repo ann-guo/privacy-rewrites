@@ -1,0 +1,35 @@
+{
+  "selected": {
+    "model": "semantic_condition_lr",
+    "C": 1.0,
+    "class_weight": null,
+    "inner_macro_f1": 0.4916038476218187
+  },
+  "candidates": [
+    {
+      "model": "tfidf_lr",
+      "C": 0.1,
+      "class_weight": "balanced",
+      "inner_macro_f1": 0.3943266359790912
+    },
+    {
+      "model": "tfidf_svm",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "inner_macro_f1": 0.31788328902681934
+    },
+    {
+      "model": "semantic_lr",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "inner_macro_f1": 0.431011172277523
+    },
+    {
+      "model": "semantic_condition_lr",
+      "C": 1.0,
+      "class_weight": null,
+      "inner_macro_f1": 0.4916038476218187
+    }
+  ],
+  "note": "Final configuration chosen on full-data grouped CV, then fitted on all eligible pairs. Use nested_selected outer results to assess the selection procedure; individual family results describe prespecified families. No independent external test set."
+}

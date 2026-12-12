@@ -1,0 +1,5 @@
+original_id,issue,severity
+140788,Whitespace-only original difference,info
+168219,Pending review: original has inconsistent n/a eligibility across sources,review
+153223,Exact repeated pair; inverse multiplicity training weights,info
+170054,Exact repeated pair; inverse multiplicity training weights,info
